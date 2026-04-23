@@ -1,0 +1,151 @@
+nav {
+    display: flex;
+    width: 100%;
+    height: auto;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.4rem;
+    
+
+}
+
+.hh {
+    flex: 1;
+    font-size: 50px;
+    font-family: sans-serif, Arial;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    color: #667EEA;
+}
+
+.links {
+    flex: 1;
+    display: flex;
+    font-size: 2.3rem;
+    list-style-type: none;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.menu {
+    flex: 0.2;
+    display: none;
+}
+
+.canva {
+    position: absolute;
+    top: 9rem;
+    margin-left: 30px;
+
+   height: 200px;
+    width: 500px;
+    padding: 1.6rem;
+}
+
+.canva-links {
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    padding: 1.8rem;
+    gap: 2rem;
+    font-size: 2.2rem;
+     
+
+}
+
+.canva {
+    height: 600px;
+    width: 300px;
+    align-items: center;
+    /* border: 2px solid greenyellow; */
+    position: absolute;
+    transform: translatex(-480px);
+    top: 27%;
+    margin-left: 150px;
+    background-color: aliceblue;
+}
+
+.close {
+    float: right;
+    margin: 15px;
+}
+
+#box:target {
+    transform: translatex(0px);
+    transition: all 0.7s ease 0s;
+}
+
+
+
+
+
+
+
+
+/*  tab*/
+
+/* @media screen and (max-width: 850px) { */
+@media screen and (max-width: 850px) {
+
+
+    .links {
+        display: none;
+    }
+
+    .menu {
+        display: block;
+        font-size: 40px;
+
+    }
+   nav {
+    /* display: flex; */
+    width: 100%;
+    height: auto;
+    /* justify-content: space-between; */
+    /* align-items: center; */
+    padding: 1.4rem;
+    /* border: 2px solid red; */
+
+}
+
+
+
+}
+
+/* mobile */
+/* @media screen and (max-width: 677px) {
+
+    .links {
+        display: none;
+    }
+
+    .menu {
+        display: block;
+        font-size: 20px;
+
+    }
+
+
+    .canva-links {
+
+        padding: 1rem;
+        gap: 1rem;
+        font-size: 20px;
+
+    }
+
+    .canva {
+        padding: 5px;
+        border: solid 2px;
+        position: absolute;
+        transform: translatex(-450px);
+        top: 27%;
+    }
+
+
+} */
+
+
+
+
