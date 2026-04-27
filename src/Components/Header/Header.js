@@ -6,7 +6,7 @@ function Header() {
        <section className='sec-3'>
                 <div className='sec3-con'>
                     <div className='sec3-head'>
-                        <h1 className='sec3-hhh'>What Makes Sharief Diffent? </h1>
+                        <h1 className='sec3-hhh'>What Makes Chandrashekar Diffent? </h1>
                       
                       <div className='sec-para'>
                          <p className='sec-ppp'>
