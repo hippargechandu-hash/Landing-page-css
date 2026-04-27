@@ -256,7 +256,7 @@
   .pp-btn {
     width: 80%;
     font-size: 15px;
-    /* margin: 10px; */
+  
   }
    .product-img1 {
   /* width: 100%; */
@@ -269,26 +269,3 @@
 }
 }
 
-
-/* @media screen and (max-width: 677px) {
-
-.products{
-  
-    height: 100%;
-    width: 100%;
-  
-  }
-
-
-  #pp-containers {
-  padding: 66px;
-}
- .pppp{
-    display: grid;
-  grid-template-columns: 1fr;
-  
- }
-
-
-
-} */

@@ -4,7 +4,6 @@
   box-sizing: none;
 }
 .sec4{
-  /* border: 10px solid gold; */
   width: 100%;
   height: 100%;
   display: flex;
@@ -27,9 +26,7 @@
 
 }
 
-.sec4{
-  
-}
+
 .sec4-div{
   height: 330px;
   width: 600px;
@@ -65,20 +62,23 @@
 
 
   .sec4-container {
-    /* border: 2px solid red; */
+
     display: flex;
     justify-content: center;
   
   }
+<<<<<<< HEAD
 
   
   /* .sec4-hhh {
     font-size: 30px;
   } */
 
+=======
+>>>>>>> 18dd7b6 (first repo)
   .sec4-pp {
     font-size: 20px;
-    /* line-height: 1.6; */
+  
   }
 
   
